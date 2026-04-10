@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Motsam Ali </title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a onclick="switchPage('home')" id="nav-home" class="active">أنا</a>
+        <a onclick="switchPage('skills')" id="nav-skills">خبراتي</a>
+        <a onclick="switchPage('edu')" id="nav-edu">دراستي</a>
+        <a onclick="switchPage('contact')" id="nav-contact">تواصل</a>
+    </nav>
+
+    <div class="page-wrapper">
+        
+        <section id="home" class="page active">
+            <div class="main-card">
+                <img src="Motsam.jpg" alt="معتصم" class="profile-pic">
+                <h1>معتصم علي حسن</h1>
+                <div class="it-title">هندسة تقنية المعلومات (IT Generalist)</div>
+                <p>📍 اليمن - الضالع</p>
+            </div>
+        </section>
+
+        <section id="skills" class="page">
+            <div class="main-card">
+                <h2 style="color: var(--neon-blue);">الخبرات والمهارات التقنية</h2>
+                <div class="skill-bar-wrapper">
+                    <div class="skill-name">الأمن السيبراني (Cybersecurity)</div>
+                    <div class="bar-outer"><div class="bar-inner" data-w="90%"></div></div>
+                    
+                    <div class="skill-name">تصميم وتطوير مواقع الويب (Full-Stack)</div>
+                    <div class="bar-outer"><div class="bar-inner" data-w="95%"></div></div>
+                    
+                    <div class="skill-name">برمجة التطبيقات (Dart, Python, C#)</div>
+                    <div class="bar-outer"><div class="bar-inner" data-w="85%"></div></div>
+                    
+                    <div class="skill-name">إدارة الشبكات وصيانة الأنظمة</div>
+                    <div class="bar-outer"><div class="bar-inner" data-w="80%"></div></div>
+             <div class="skill-name">
+أنشاء قواعد البيانات
+ </div>
+ <div class="bar-outer"><div class="bar-inner" data-w="75%"></div></div>
+ 
+<div class="skill-name">
+الذكاء الاصطناعي ( AI )
+ </div>
+ <div class="bar-outer"><div class="bar-inner" data-w="85%"></div></div>
+ 
+ <div class="skill-name">
+كل ما يخص Termux
+ </div>
+ 
+ <div class="bar-outer"><div class="bar-inner" data-w="95%"></div></div>
+ 
+ <div class="skill-name">
+تصميم قوالب وشعارات الشركات 
+ </div>
+ 
+ <div class="bar-outer"><div class="bar-inner" data-w="85%"></div></div>
+ 
+   <div class="skill-name">
+تصميم السيرات الذاتية
+ </div>
+
+ <div class="bar-outer"><div class="bar-inner" data-w="100%"></div></div>
+  </div>
+            </div>
+        </section>
+
+        <section id="edu" class="page">
+            <div class="main-card">
+                <h2 style="color: var(--neon-purple);">المسار التعليمي</h2>
+                <div style="border-right: 3px solid var(--neon-purple); padding-right: 20px; text-align: right;">
+                    <h3>كلية المجتمع</h3>
+                    <p><strong>التخصص:</strong> هندسة تقنية المعلومات (IT) - القسم العام</p>
+                    <p>دراسة شاملة تغطي كافة تخصصات التكنولوجيا.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="page">
+            <div class="main-card">
+                <h2>تواصل معي الآن</h2>
+                <input type="text" id="senderName" placeholder="اسمك الكريم">
+                <textarea id="senderMsg" rows="3" placeholder="اكتب رسالتك هنا..."></textarea>
+                
+                <div class="btn-box">
+                    <button onclick="openWA()" class="btn whatsapp-btn"> واتساب </button>
+                    "
+                    <button onclick="openGM()" class="btn gmail-btn">Gmail</button>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
